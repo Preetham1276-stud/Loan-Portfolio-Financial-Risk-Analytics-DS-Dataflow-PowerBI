@@ -15,8 +15,6 @@ The interactive dashboard provides insights across three major analytical areas:
 
 The project explores relationships between loan characteristics, applicant demographics, financial attributes, and loan defaults to support better understanding of portfolio behavior and financial risk.
 
-## Dashboard - https://app.powerbi.com/view?r=eyJrIjoiODE5YjI4ODItYTczYy00ZDllLWEzM2QtZDcwYWVhMWIyOWIwIiwidCI6IjBmNjEyZWJkLTJhZWItNGI1MS1iMmU2LThiMzUxODQyZjI0MiJ9
-
 ## Project Workflow
 
 ```text
